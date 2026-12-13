@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ThinSide · Read both sides of a Solana pool</title>
+<link rel="stylesheet" href="lens.css"></head>
+<body>
+<header><div class="wrap nav">
+<div class="brand"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#b7f78a"/><path fill="#142c33" d="M6 7h14v5h-4v14h-6V12H6zm17 0h3v19h-3z"/></svg>ThinSide</div>
+<span class="strap">SOLANA &nbsp; / &nbsp; DATA DESK</span>
+<button id="how">Method</button><button id="inspect" class="green">Inspect a pool <span>↗︎</span></button>
+</div></header>
+<main class="wrap">
+<div class="intro"><h1>How much is actually USDC?</h1><div class="by">Powered by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> · <a target="_blank" rel="noopener" href="https://www.geckoterminal.com/">GeckoTerminal</a></div></div>
+<div class="columns">
+<section id="focus" tabindex="-1" aria-label="Selected pool">
+<div class="top"><div><div id="when" class="kicker"></div><h2 id="name"></h2></div>
+<button id="update" class="plain">↻ &nbsp; Refresh</button></div>
+<div class="metrics">
+<div><div class="label">Reported liquidity</div><strong id="headline"></strong><span id="dex"></span></div>
+<div><div class="label">USDC units in the API</div><strong id="units"></strong><span id="value"></span></div>
+</div>
+<div class="plot">
+<div class="smallrow"><b>USDC value per $1M of combined marks</b><span>Log scale</span></div>
+<div id="chart"></div>
+<div id="explanation"></div>
+</div>
+<div id="check"></div><div id="market"></div>
+<div class="bottom"><button id="brief" class="dark">Get reporting note</button><button id="card" class="plain">Save chart ↓</button><a id="source" target="_blank" rel="noopener">View pool ↗︎</a></div>
+</section>
+<aside>
+<div class="rail"><b>Field notes</b><span>08 &nbsp; / &nbsp; ARCHIVE</span></div>
+<div id="sort"><button data-mode="cases" aria-pressed="true">Cases</button><button data-mode="total">Liquidity ↓</button><button data-mode="ppm">USDC share ↓</button></div>
+<div id="list"></div>
+<div class="footnote">Eight pools in one API call. Four Raydium vaults checked on Solana before and after the request.</div>
+</aside>
+</div>
+<div id="facts"></div>
+<div class="foot">Inventory only. Concentrated positions can be one-sided. These values cannot establish trade depth, fraud or token affiliation. &nbsp; <button id="more">Read the method ↗︎</button></div>
+</main>
+<dialog id="popup" aria-labelledby="title"><div class="modalhead"><h2 id="title"></h2><button id="close" aria-label="Close">×</button></div><div id="content"></div></dialog>
+<script src="cases.js"></script><script src="core.js"></script><script src="audit.js"></script><script src="app.js"></script>
+</body></html>
